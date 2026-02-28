@@ -1,0 +1,14 @@
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\bin\Debug\net10.0\Problem1_CoffeeShop.exe
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\bin\Debug\net10.0\Problem1_CoffeeShop.deps.json
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\bin\Debug\net10.0\Problem1_CoffeeShop.runtimeconfig.json
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\bin\Debug\net10.0\Problem1_CoffeeShop.dll
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\bin\Debug\net10.0\Problem1_CoffeeShop.pdb
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\Problem1_CoffeeShop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\Problem1_CoffeeShop.AssemblyInfoInputs.cache
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\Problem1_CoffeeShop.AssemblyInfo.cs
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\Problem1_CoffeeShop.csproj.CoreCompileInputs.cache
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\Problem1_CoffeeShop.dll
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\refint\Problem1_CoffeeShop.dll
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\Problem1_CoffeeShop.pdb
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\Problem1_CoffeeShop.genruntimeconfig.cache
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem1_CoffeeShop\obj\Debug\net10.0\ref\Problem1_CoffeeShop.dll

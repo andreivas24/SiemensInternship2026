@@ -1,0 +1,14 @@
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\bin\Debug\net10.0\Problem2_SieMarket.exe
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\bin\Debug\net10.0\Problem2_SieMarket.deps.json
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\bin\Debug\net10.0\Problem2_SieMarket.runtimeconfig.json
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\bin\Debug\net10.0\Problem2_SieMarket.dll
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\bin\Debug\net10.0\Problem2_SieMarket.pdb
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\Problem2_SieMarket.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\Problem2_SieMarket.AssemblyInfoInputs.cache
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\Problem2_SieMarket.AssemblyInfo.cs
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\Problem2_SieMarket.csproj.CoreCompileInputs.cache
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\Problem2_SieMarket.dll
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\refint\Problem2_SieMarket.dll
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\Problem2_SieMarket.pdb
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\Problem2_SieMarket.genruntimeconfig.cache
+C:\Users\Andrei\source\repos\SiemensInternship_VasilacheAndrei\Problem2_SieMarket\obj\Debug\net10.0\ref\Problem2_SieMarket.dll
